@@ -14,7 +14,7 @@ By night I wonder how far the other kind can go.
   I want built and why, I argue with the AI about how, and I insist on the tests.
   Call it vibe-coding with a neurologist's suspicion of anything that hasn't been measured.
 
-**Currently:** a native Rust + Metal inference engine that runs a 26B-parameter model on
+**Currently:** [InferenceInkRust](https://github.com/czrb1987/InferenceInkRust), a native Rust + Metal inference engine that runs a 26B-parameter model on
 a laptop faster than it has any right to.
 
 *"The complexity of the brain is staggering. So is the number of tabs I have open."*
